@@ -71,7 +71,7 @@ _TextButton.MouseButton1Click:Connect(function()
 
         _ScreenGui.Enabled = false
 
-         loadstring(game:HttpGe('https://raw.githubusercontent.com/syarifazzaril-web/Sc-New-UpdV2/refs/heads/main/Hub')))()
+        loadstring(game:HttpGe('https://raw.githubusercontent.com/syarifazzaril-web/Sc-New-UpdV2/refs/heads/main/Hub')))()
     end
 end)
 
