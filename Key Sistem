@@ -56,7 +56,7 @@ _TextButton.TextStrokeTransparency = 0
 _TextButton.TextWrapped = true
 
 _TextButton.MouseButton1Click:Connect(function()
-    if _TextBox.Text ~= 'BUBBLLBB93028387' then
+    if _TextBox.Text ~= 'ARIL' then
         _TextBox.TextColor3 = Color3.fromRGB(255, 43, 43)
         _TextBox.Text = 'Invalid Key!'
 
